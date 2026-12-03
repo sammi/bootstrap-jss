@@ -20,7 +20,7 @@
     "react-jss": "10.9.0"
   },
   "devDependencies": {
-    "@babel/core": "7.17.8",
+    "@babel/core": "7.29.6",
     "@storybook/addon-storyshots": "6.4.19",
     "@storybook/react": "6.4.19",
     "@storybook/storybook-deployer": "2.8.11",
